@@ -1,0 +1,15 @@
+import type { RouterClient } from "@orpc/server";
+import { createApp } from "./__core/app";
+import { ping } from "./routes/ping";
+import { catalog } from "./routes/catalog";
+import { admin } from "./routes/admin";
+import { traffic } from "./routes/traffic";
+import { media, streamPublished } from "./routes/media";
+import { auth } from "./auth";
+export const router = { ping, catalog, admin, traffic, media };
+export type AppRouter = typeof router;
+export type AppRouterClient = RouterClient<AppRouter>;
+const app = createApp(router);
+app.on(["GET", "POST"], "/api/auth/*", (c) => auth.handler(c.req.raw));
+app.get("/api/media/:id", streamPublished);
+export default app;

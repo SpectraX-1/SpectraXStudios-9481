@@ -1,0 +1,1 @@
+Revised scope approved: public editorial catalog, owner contact only; no checkout, payments, or shipping rates. Google-only admin, verified address tinashechigwende10@gmail.com. Managed SQL and object storage; privacy-minded first-party traffic and contact click analytics. Demonstration catalog must be clearly marked as editorial samples and removable from settings.
